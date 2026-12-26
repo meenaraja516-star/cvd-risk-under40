@@ -1,0 +1,6 @@
+pytorch-tabnet
+torch
+scikit-learn
+numpy
+pandas
+matplotlib
