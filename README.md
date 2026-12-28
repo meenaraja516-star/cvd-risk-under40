@@ -1,4 +1,4 @@
-# Cardiovascular risk category classification in adults below 40
+#Cardiovascular Risk Prediction in Adults Below 40 Using Survey-Based Health and Lifestyle Factors
 
 Code for the paper "Cardiovascular Risk Category Classification in Adults Below 40 Using
 Survey-Based Health and Lifestyle Factors" (Linear SVM and TabNet).
